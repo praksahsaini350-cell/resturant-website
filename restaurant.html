@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Taste Restaurant</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+        
+        body {
+            font-family: Arial;
+            background: #fffaf3;
+            color: #30251c
+        }
+        
+        header {
+            background: #271b15;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center
+        }
+        
+        .logo {
+            font-size: 27px;
+            color: #e9b45d;
+            font-weight: bold
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px
+        }
+        
+        .hero {
+            padding: 100px 8%;
+            background: linear-gradient(#0008, #0009), url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400') center/cover;
+            color: white
+        }
+        
+        .hero h1 {
+            font-size: 52px;
+            margin-bottom: 18px
+        }
+        
+        .hero p {
+            font-size: 17px;
+            line-height: 1.8;
+            margin-bottom: 25px
+        }
+        
+        .btn {
+            display: inline-block;
+            background: #d79a3c;
+            color: white;
+            padding: 14px 25px;
+            text-decoration: none;
+            border-radius: 5px
+        }
+        
+        section {
+            padding: 60px 8%
+        }
+        
+        h2 {
+            text-align: center;
+            font-size: 34px;
+            margin-bottom: 35px
+        }
+        
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px
+        }
+        
+        .food {
+            background: white;
+            border-radius: 13px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px #00000012;
+            padding-bottom: 20px
+        }
+        
+        .food img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover
+        }
+        
+        .food h3,
+        .food p,
+        .food strong {
+            margin: 12px 17px;
+            display: block
+        }
+        
+        .food strong {
+            color: #bd7920;
+            font-size: 20px
+        }
+        
+        .story {
+            text-align: center;
+            background: #f1e5d3;
+            line-height: 1.8
+        }
+        
+        .booking {
+            background: #302018;
+            color: white
+        }
+        
+        .booking form {
+            max-width: 600px;
+            margin: auto;
+            display: grid;
+            gap: 15px
+        }
+        
+        input,
+        select,
+        textarea {
+            padding: 14px;
+            border: 0;
+            border-radius: 5px;
+            font-size: 15px
+        }
+        
+        .booking button {
+            background: #d79a3c;
+            color: white;
+            padding: 15px;
+            border: 0;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #271b15;
+            color: white;
+            line-height: 1.8
+        }
+        
+        @media(max-width:700px) {
+            header {
+                flex-direction: column;
+                gap: 15px
+            }
+            nav a {
+                margin: 5px
+            }
+            .menu {
+                grid-template-columns: 1fr 1fr
+            }
+            .hero h1 {
+                font-size: 38px
+            }
+        }
+        
+        @media(max-width:450px) {
+            .menu {
+                grid-template-columns: 1fr
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Royal Taste.</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#story">About</a>
+            <a href="#booking">Booking</a>
+        </nav>
+    </header>
+
+    <div class="hero" id="home">
+        <h1>Good Food. Great Moments.</h1>
+        <p>Experience delicious flavours, fresh ingredients<br>and unforgettable dining with us.</p>
+        <a href="#menu" class="btn">Explore Menu</a>
+    </div>
+
+    <section id="menu">
+        <h2>Our Special Menu</h2>
+
+        <div class="menu">
+
+            <div class="food">
+                <img src="https://images.unsplash.com/photo- pizza" alt="Pizza" onerror="this.src='https://images.unsplash.com/photo-1579751626657-72bc17010498?w=500'">
+                <h3>Italian Pizza</h3>
+                <p>Fresh cheese, vegetables and special sauce.</p>
+                <strong>₹249</strong>
+            </div>
+
+            <div class="food">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Burger">
+                <h3>Classic Burger</h3>
+                <p>Delicious burger with fresh ingredients.</p>
+                <strong>₹149</strong>
+            </div>
+
+            <div class="food">
+                <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=500" alt="Pasta">
+                <h3>Italian Pasta</h3>
+                <p>Creamy pasta with herbs and cheese.</p>
+                <strong>₹199</strong>
+            </div>
+
+            <div class="food">
+                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=500" alt="Dessert">
+                <h3>Sweet Dessert</h3>
+                <p>A perfect sweet ending to your meal.</p>
+                <strong>₹129</strong>
+            </div>
+
+            <div class="food">
+                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500" alt="Salad">
+                <h3>Fresh Salad</h3>
+                <p>Healthy and fresh seasonal vegetables.</p>
+                <strong>₹159</strong>
+            </div>
+
+            <div class="food">
+                <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=500" alt="Drink">
+                <h3>Special Drink</h3>
+                <p>Refreshing drink for every occasion.</p>
+                <strong>₹99</strong>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="story" id="story">
+        <h2>Our Story</h2>
+        <p>Welcome to Royal Taste. We believe that great food brings people together. Our restaurant offers fresh ingredients, delicious recipes and warm hospitality.</p>
+    </section>
+
+    <section class="booking" id="booking">
+        <h2>Book Your Table</h2>
+
+        <form onsubmit="book(event)">
+            <input type="text" placeholder="Your Name" required>
+            <input type="tel" placeholder="Phone Number" required>
+            <input type="date" id="date" required>
+            <select required>
+<option value="">Select Guests</option>
+<option>1-2 Guests</option>
+<option>3-4 Guests</option>
+<option>5-6 Guests</option>
+<option>7+ Guests</option>
+</select>
+            <select required>
+<option value="">Select Time</option>
+<option>12:00 PM</option>
+<option>1:00 PM</option>
+<option>7:00 PM</option>
+<option>8:00 PM</option>
+<option>9:00 PM</option>
+</select>
+            <textarea placeholder="Special Request"></textarea>
+            <button type="submit">Request Booking</button>
+        </form>
+    </section>
+
+    <footer>
+        <h2>Royal Taste Restaurant</h2>
+        <p>Jaipur, Rajasthan</p>
+        <p>Phone: +91 90000 00000</p>
+        <p>Email: hello@royaltaste.example</p>
+        <p>© 2026 Royal Taste. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById("date").min = new Date().toISOString().split("T")[0];
+
+        function book(event) {
+            event.preventDefault();
+            alert("Thank you! Your demo booking request has been received.");
+            event.target.reset();
+        }
+    </script>
+
+</body>
+
+</html>
